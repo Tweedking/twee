@@ -1,1 +1,151 @@
+<!Doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="chrom" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="learn coding for free">
+    <meta name="keywords" content="html, css, javascript">
+    <title>web learner</title>
+  </head>
+<style>
+  body{
+    padding: 0;
+    margin: 0;
+    font-size: 14px; 
+    font-Family: serif;
+  }
+  header{
+    background-color: #333;
+    color: #fff;
+    padding: 14px 20px;
+  }
+  header h1{
+    margin: 0 auto;
+    font-size: 25px;
+    text-align: center;
+  }
+  header nav { 
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  header nav li{
+    margin: 0 15px;
+  }
+  header nav li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    text-align: center;
+  }
+  header nav li a:hover{
+    color: aqua;
+    background-color: brown;
+    border: 5px;
+    border-bottom: #fff 5px solid;
+    padding: 5px 10px;
+    opacity: 0.8;
+  }
+  a{
+    text-decoration: none;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 5px;
+  }
+  button{
+    padding: 10px 15px;
+    margin: 0 10px;
+    font-size: 14px;
+    background-color: brown;
+    align-items: center;
+    justify-items: center;
+    color: #fff; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200, 1fr));
+    gap: 1em;
+    padding: 20px;
+    margin: 0;
+    max-width: 1200px;
+    background-color: aquamarine;
+  }
+  .container .grid{
+    background-color: #fff;
+    padding: 20px;
+    marigin: auto;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  }
+  .grid a button:hover{
+    transition: transform 0.3s ease;
+    transform: scale(1.05);
+  }
+  .footer{
+    background-color: #333;
+    padding: 10px;
+    color: #fff;
+    text-align: center;
+  }
+  .footer p{
+    margin: 5px 0;
+    font-size: 20px;
+  }
+  .footer P:hover{
+    color: aqua;
+    font-size: 22px;
+    font-weight: 200;
+    cursor: pointer;
+  }
+  .footer p::selection{
+    background-color: browm;
+    color: #fff;
+  }
+  @media (max-width: 600px){
+    .comtainer{
+      grid-template-colomns: 1fr;
+    }
+  }
+</style>
+<header>
+  <h1>web learner</h1>
+  <div>
+    <nav>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="">css</a></li>
+      <li><a href="">javascript</a></li>
+    </nav>
+  </div>
+</header>
+<body>
+  <div class="container">
+    <div class="grid">
+      <h2>HTML</h2>
+      <p>learn how html works and how you can do the html triks on web developments</p>
+      <a href=""><button>learn more</button></a>
+    </div>
+    <div class="grid">
+      <h2>CSS</h2>
+      <p>learn css things on how to customs your html web so as your project to more classic way</p>
+      <a href=""><button>learn more</button></a>
+    </div>
+    <div class="grid">
+      <h2>JAVASCRIPT</h2>
+      <p>learn for free on how to code using javascript code so as to make your website to become alive</p>
+      <a href=""><button>learn more</button></a>
+  </div>
 
+<footer class="footer">
+  <p>&copy; 2025, web learner | PANTA_WIZZY</p>
+  <p>All right reserve</p>
+</body>
+</html>
